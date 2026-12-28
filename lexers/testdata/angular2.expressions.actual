@@ -1,0 +1,7 @@
+<p>{{ price * (100 - discount) / 100 }} {{ items[0]?.name ?? 'none' }}</p>
+<p>{{ count !== 0 && !hidden || $index >= 10 }} {{ day | date: 'short' }}</p>
+@if (user.age > 18) {
+  <b>{{ { a: [1, 2] } | json }}</b>
+} @else {
+  <a (click)="open()" [title]="name">2 * 3 (six) #1</a>
+}
