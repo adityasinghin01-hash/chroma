@@ -1,0 +1,7 @@
+PROPFIND /files/ HTTP/1.1
+Host: example.com
+Depth: 1
+Content-Type: application/xml
+
+<?xml version="1.0"?>
+<propfind xmlns="DAV:"><allprop/></propfind>

@@ -1,0 +1,12 @@
+[
+  {"type":"Name","value":"Cache-Control"},
+  {"type":"Operator","value":":"},
+  {"type":"Text","value":" "},
+  {"type":"Literal","value":"max-age=604800, must-revalidate"},
+  {"type":"Text","value":"\n"},
+  {"type":"Name","value":"ETag"},
+  {"type":"Operator","value":":"},
+  {"type":"Text","value":" "},
+  {"type":"Literal","value":"\"33a64df5\""},
+  {"type":"Text","value":"\n"}
+]
